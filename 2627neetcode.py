@@ -77,3 +77,32 @@ k = 2
 print(topk_frequent(nums,k))
 
 
+#brute force product of an array except itself
+
+def product_except_self(nums):
+    s = []
+    for i in range(len(nums)):
+        product = 1
+        for j in range(len(nums)):
+            if j != i:
+                product = product * nums[j]
+        s.append(product)
+    return s
+
+print(product_except_self([1, 2, 4, 6]))
+
+#optimal solution 
+def product_except_self(nums):
+    s = [1] * len(nums)
+
+    left = 1
+    for i in range(len(nums)):
+        s[i] = left
+        left = left * nums[i]
+
+    right = 1
+    for i in range(len(nums) - 1, -1, -1):
+        s[i] = s[i] * right
+        right = right * nums[i]
+
+    return s
