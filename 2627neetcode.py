@@ -41,6 +41,7 @@ print(two_sum(nums,target))
 # Input: strs = ["act","pots","tops","cat","stop","hat"]
 
 # Output: [["hat"],["act", "cat"],["stop", "pots", "tops"]]
+# out= {} actually looks like {"aet": ["eat", "tea"], "ant": ["tan"]} 
 
 def group_anagrams(strs):
     out = {}

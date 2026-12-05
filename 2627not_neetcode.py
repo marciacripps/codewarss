@@ -25,3 +25,17 @@ def number_of_pairs(gloves):
 gloves = ["red", "red", "red", "red", "red", "red"]
 
 print(number_of_pairs(gloves))
+
+
+# Find Screen https://www.codewars.com/kata/5bbd279c8f8bbd5ee500000f/train/python 
+#Given an integer width and a string ratio written as WIDTH:HEIGHT, output the screen dimensions as a string written as WIDTHxHEIGHT.
+#test.assert_equals(find_screen_height(1024, "4:3"), "1024x768")
+#test.assert_equals(find_screen_height(1280, "16:9"), "1280x720")
+# the math is 1024 * 3/4 for first one so don't over think that part
+
+def find_screen_height(width, ratio): 
+    nums = list(map(int,ratio.split(':')))
+    height = int(width * nums[1]/nums[0])
+    return f'{width}x{height}'
+
+print(find_screen_height(1024, "4:3"))
