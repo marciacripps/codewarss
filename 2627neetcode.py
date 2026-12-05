@@ -50,7 +50,7 @@ def group_anagrams(strs):
         if key in out:
             out[key].append(i)
         else:
-            out[i] = [i]
+            out[key] = [i]
     return list(out.values())
 
 strs = ["act","pots","tops","cat","stop","hat"]
