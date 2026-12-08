@@ -94,16 +94,18 @@ print(product_except_self([1, 2, 4, 6]))
 
 #optimal solution 
 def product_except_self(nums):
-    s = [1] * len(nums)
+    s = [1] * len(nums)          # one slot per position
 
     left = 1
     for i in range(len(nums)):
-        s[i] = left
-        left = left * nums[i]
+        s[i] = left              # store left product
+        left = left * nums[i]    # update for next position
 
     right = 1
     for i in range(len(nums) - 1, -1, -1):
-        s[i] = s[i] * right
-        right = right * nums[i]
+        s[i] = s[i] * right      # multiply in right product
+        right = right * nums[i]  # update for next position
 
     return s
+
+print(product_except_self([1, 2, 3]))
