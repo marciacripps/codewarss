@@ -16,6 +16,22 @@ def has_dupes(nums):
 nums = [1, 2, 3, 3]
 print(has_dupes(nums))
 
+#is palindrome
+# Input: s = "Was it a car or a cat I saw?"
+# Output: true
+# Input: s = "tab a cat"
+# Output: false
+
+def isPalindrome(s): 
+        #clean the str w ''.join(.lower()) and .isalnum()
+        #reach for [::-1] to do the reverse work 
+        cleaned = ''.join(i.lower() for i in s if i.isalnum())
+        if cleaned == cleaned[::-1]:
+            return True
+        else:
+            return False
+
+print(isPalindrome("Was it a car or a cat I saw?"))
 
 # Input: 
 # nums = [3,4,5,6], target = 7
@@ -109,3 +125,5 @@ def product_except_self(nums):
     return s
 
 print(product_except_self([1, 2, 3]))
+
+
