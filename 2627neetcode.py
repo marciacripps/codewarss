@@ -1,3 +1,13 @@
+#this is simple just return evens
+def only_evens(nums):
+    s = []
+    for i in nums:
+        if i % 2 == 0:
+            s.append(i)
+    return s
+
+print(only_evens([1,2,3,4]))
+
 # Example 1:
 
 # Input: nums = [1, 2, 3, 3]
