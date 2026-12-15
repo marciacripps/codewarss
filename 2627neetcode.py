@@ -136,4 +136,20 @@ def product_except_self(nums):
 
 print(product_except_self([1, 2, 3]))
 
+def is_valid_sudoku(board):
+    seen = set()
+    for r in range(9):
+        for c in range(9):
+            val = board[r][c]
+            if val == ".":
+                continue
+            row_key = (val, "row", r)
+            col_key = (val, "col", c)
+            box_key = (val, "box", r // 3, c // 3)
+            if row_key in seen or col_key in seen or box_key in seen:
+                return False
+            seen.add(row_key)
+            seen.add(col_key)
+            seen.add(box_key)
+    return True
 
