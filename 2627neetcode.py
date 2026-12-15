@@ -26,6 +26,12 @@ def has_dupes(nums):
 nums = [1, 2, 3, 3]
 print(has_dupes(nums))
 
+#try it in one line 
+def has_dupes_one_line(nums):
+    return len(nums)!=len(set(nums))
+
+print(has_dupes_one_line([1,1,2]))
+
 #is palindrome
 # Input: s = "Was it a car or a cat I saw?"
 # Output: true
