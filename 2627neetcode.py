@@ -49,6 +49,13 @@ def isPalindrome(s):
 
 print(isPalindrome("Was it a car or a cat I saw?"))
 
+#simple 
+def is_anagram(s,t):
+    if len(s)!=len(t):
+        return False
+    return sorted(s)==sorted(t)
+
+
 # Input: 
 # nums = [3,4,5,6], target = 7
 
